@@ -4,7 +4,7 @@ import Sidebar from "./components/Sidebar";
 import Home from "./pages/Home";
 import ClassPage from "./pages/Class";
 import StudentsPage from "./pages/Students";
-import FinancePage from "./pages/Finance";
+import FinancePage from "./pages/Finance"; 
 import StaffPage from "./pages/Staff";
 import RegistrationPage from "./pages/Registration";
 
