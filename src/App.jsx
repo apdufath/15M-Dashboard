@@ -7,7 +7,8 @@ import StudentsPage from "./pages/Students";
 import FinancePage from "./pages/Finance"; 
 import StaffPage from "./pages/Staff"; 
 import RegistrationPage from "./pages/Registration";
- lkgjwersoi
+
+
 function App() { 
   return (
     <BrowserRouter>
