@@ -8,7 +8,7 @@ import FinancePage from "./pages/Finance";
 import StaffPage from "./pages/Staff";
 import RegistrationPage from "./pages/Registration";
 
-function App() {
+function App() { 
   return (
     <BrowserRouter>
       <div className="dashboard">
