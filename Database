@@ -11,7 +11,7 @@ CREATE TABLE Students (
     Age INT,
     Phone VARCHAR(20),
     Grade VARCHAR(10),
-    Class VARCHAR(10),
+    Class VARCHAR(10),  
     Section VARCHAR(10) 
 ); 
 
