@@ -6,7 +6,7 @@ GO
     
 CREATE TABLE Students ( 
     ID INT PRIMARY KEY,
-    First_Name VARCHAR(20),
+    First_Name VARCHAR(20), 
     Last_Name VARCHAR(20),
     Age INT,
     Phone VARCHAR(20),
